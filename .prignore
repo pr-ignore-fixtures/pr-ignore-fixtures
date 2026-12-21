@@ -1,0 +1,5 @@
+# Paths matched here do not need review.
+generated/
+*.lock
+docs/**/*.md
+!docs/security/**

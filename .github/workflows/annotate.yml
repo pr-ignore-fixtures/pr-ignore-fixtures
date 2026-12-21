@@ -1,0 +1,14 @@
+name: Fixture checks
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  annotate:
+    name: Fixture annotation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report runner Node.js version
+        run: node --version
+      - name: Annotate an ignored file
+        run: echo "::warning file=generated/with-annotation.ts,line=2,title=Fixture check::This annotation is created on purpose by the fixture workflow."

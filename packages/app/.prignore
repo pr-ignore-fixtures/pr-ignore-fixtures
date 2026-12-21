@@ -1,0 +1,2 @@
+# Patterns in a nested .prignore are relative to its own directory.
+/snapshots/
